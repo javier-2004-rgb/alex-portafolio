@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio de Alex Javier Balcazar Masa</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Alex Javier Balcazar Masa</h1>
+        
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="sobre.html">Sobre mi</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="inicio">
+            <h2>¡Hola! Soy Alex</h2>
+            <img src="/img/a.jpg" alt="Tu fotografia profesional" width="150" height="150">
+            <p>Soy un **Desarrollador Web Junior** apasionado por la tecnologia y la creacion de soluciones digitales innovadoras. Mi enfoque esta en el desarrollo front-end y la experiencia de usuario.</p>
+        </section>
+
+        <section id="proyectos">
+            <h2>✨ Proyectos</h2>
+
+            <div class="container-proyectos"> 
+                <article>
+                    <h3>Proyecto 1: E-commerce de Libros</h3>
+                    <p>Desarrollo de una plataforma de comercio electronico utilizando HTML, CSS y JavaScript. Enfoque en la usabilidad y un diseno responsivo.</p>
+                </article>
+
+                <article>
+                    <h3>Proyecto 2: Clon de Red Social</h3>
+                    <p>Recreacion de la interfaz de una red social popular (solo front-end) para practicar el manejo de layouts complejos con Flexbox y Grid.</p>
+                </article>
+
+                <article>
+                    <h3>Proyecto 3: Calculadora Cientifica</h3>
+                    <p>Implementacion de una calculadora funcional utilizando logica avanzada en JavaScript.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="contacto">
+            <h2>✉️ Contacto</h2>
+            <p><strong>Teléfono:</strong> <a href="tel:+593990216264">0990216264</a></p>
+            
+            <form action="#" method="POST">
+                <div>
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                </div>
+                <div>
+                    <label for="correo">Correo:</label>
+                    <input type="email" id="correo" name="correo" required>
+                </div>
+                <div>
+                    <label for="mensaje">Mensaje:</label>
+                    <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+                </div>
+                <button type="submit">Enviar Mensaje</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Alex Javier Balcazar Masa. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,280 @@
+/* --- Paso 12: Estilos para la Seccion de Proyectos --- */
+
+#proyectos {
+    padding: 60px 20px;
+}
+
+.container-proyectos {
+    display: flex; 
+    justify-content: space-around; 
+    gap: 30px; 
+    flex-wrap: wrap; 
+    margin-top: 40px;
+}
+
+#proyectos article {
+    flex: 1; 
+    min-width: 300px; 
+    background-color: #f9f9f9;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: left;
+    transition: transform 0.3s, box-shadow 0.3s;
+    border: 1px solid #ddd;
+}
+
+#proyectos article:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+#proyectos article h3 {
+    color: #34495e;
+    margin-bottom: 10px;
+}
+
+
+#contacto form {
+    max-width: 500px;
+    margin: 30px auto 0 auto; 
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    text-align: left;
+    background-color: #fafafa;
+}
+
+#contacto div {
+    margin-bottom: 15px;
+}
+
+#contacto label {
+    display: block; 
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+#contacto input[type="text"],
+#contacto input[type="email"],
+#contacto textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+#contacto button[type="submit"] {
+    background-color: #2c3e50;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.3s;
+    display: block; 
+    width: 100%;
+    margin-top: 20px;
+}
+
+#contacto button[type="submit"]:hover {
+    background-color: #34495e;
+}
+
+
+/* Reset Basico y Body (Pasos 7 y 8) */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4; 
+    color: #333; 
+}
+
+/* Estilos de Cabecera  */
+header {
+    background-color: #2c3e50;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+header h1 {
+    color: white; 
+    margin-bottom: 10px;
+    padding: 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 25px; 
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 15px;
+    transition: background-color 0.3s; 
+}
+
+nav ul li a:hover {
+    background-color: #34495e;
+    border-radius: 5px;
+}
+
+/* --- Estilos para el Cuerpo Principal (Main) --- */
+
+main {
+    max-width: 1200px; 
+    margin: 20px auto; 
+    padding: 20px;
+    background-color: white; 
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); 
+    border-radius: 8px;
+}
+
+section {
+    padding: 40px 0;
+    border-bottom: 1px solid #ddd; 
+    text-align: center; 
+}
+
+section:last-child {
+    border-bottom: none;
+}
+
+section h2 {
+    font-size: 2.2em;
+    color: #2c3e50;
+    margin-bottom: 30px;
+}
+
+/* ---  Estilos para la Foto de Perfil --- */
+
+#inicio img {
+    border-radius: 50%;
+    width: 150px;
+    height: 150px; 
+    border: 3px solid #2c3e50; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    margin-bottom: 20px;
+    object-fit: cover;
+}
+
+#inicio p {
+    max-width: 700px;
+    margin: 0 auto; 
+    font-size: 1.1em;
+    padding-bottom: 40px;
+}
+
+/* --- Estilos para la Seccion de Proyectos --- */
+
+#proyectos {
+    padding: 60px 20px;
+}
+
+.container-proyectos {
+    display: flex; 
+    justify-content: space-around; 
+    gap: 30px; 
+    flex-wrap: wrap; 
+    margin-top: 40px;
+}
+
+#proyectos article {
+    flex: 1; 
+    min-width: 300px; 
+    background-color: #f9f9f9;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: left;
+    transition: transform 0.3s, box-shadow 0.3s;
+    border: 1px solid #ddd;
+}
+
+#proyectos article:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+#proyectos article h3 {
+    color: #34495e;
+    margin-bottom: 10px;
+}
+
+/* --- Estilos para el Formulario de Contacto --- */
+
+#contacto form {
+    max-width: 500px;
+    margin: 30px auto 0 auto; 
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    text-align: left;
+    background-color: #fafafa;
+}
+
+#contacto div {
+    margin-bottom: 15px;
+}
+
+#contacto label {
+    display: block; 
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+#contacto input[type="text"],
+#contacto input[type="email"],
+#contacto textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+#contacto button[type="submit"] {
+    background-color: #2c3e50;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.3s;
+    display: block; 
+    width: 100%;
+    margin-top: 20px;
+}
+
+#contacto button[type="submit"]:hover {
+    background-color: #34495e;
+}
+
+/* --- Estilos para el Pie de Pagina (Footer) --- */
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 20px;
+}
+
+footer p {
+    margin: 0;
+    font-size: 0.9em;
+}
